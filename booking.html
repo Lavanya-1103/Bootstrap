@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChaloChale</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                    <div class="container">
+                        <a class="navbar-brand fw-bold" href="#">ChaloChale</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                            aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="menu">
+                            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                                <li class="nav-item"><a class="nav-link active" href="index1.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="destination.html">Destinations</a></li>
+                                <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                                <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                            </ul>
+
+                            <a href="signup.html" class="btn btn-warning ms-lg-3">Sign Up</a>
+                            <a href="login.html" class="btn btn-warning ms-lg-3">Login</a>
+
+                        </div>
+                    </div>
+                </nav>
+                <!-- Nav Bar End -->
+
+
+                <section class="py-5 bg-light text-center">
+                    <h1 class="fw-bold">Book Your Trip</h1>
+                    <p>Fill the form and submit your travel request</p>
+                </section>
+
+                <section class="booking-section py-5">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-12 col-md-10 col-lg-8">
+                                <div class="card booking-card shadow-sm p-4 rounded-4">
+                                    <h3 class="text-center fw-bold mb-4">Booking Form</h3>
+                                    <form id="bookingForm">
+                                        <div class="row g-3">
+                                            <div class="col-md-6">
+                                                <label for="b_name" class="form-label">Full name</label>
+                                                <input type="text" id="b_name" name="name" class="form-control" required>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label for="b_email" class="form-label">Email Address</label>
+                                                <input type="email" id="b_email" name="email" class="form-control" required>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <label for="b_destination" class="form-label">Select Destination</label>
+                                                <select id="b_destination" name="destination" class="form-select">
+                                                    <option>Goa</option>
+                                                    <option>Manali</option>
+                                                    <option>Kerala</option>
+                                                    <option>Jaipur</option>
+                                                    <option>Agra</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="col-md-3">
+                                                <label for="b_start" class="form-label">Start Date</label>
+                                                <input type="date" id="b_start" name="start" class="form-control">
+                                            </div>
+
+                                            <div class="col-md-3">
+                                                <label for="b_end" class="form-label">End Date</label>
+                                                <input type="date" id="b_end" name="end" class="form-control">
+                                            </div>
+
+                                            <div class="col-md-4">
+                                                <label for="b_people" class="form-label">Number of people</label>
+                                                <input type="number" id="b_people" name="people" class="form-control" min="1" value="1">
+                                            </div>
+
+                                            <div class="col-12">
+                                                <label for="b_message" class="form-label">Message / Requirements</label>
+                                                <textarea id="b_message" name="message" class="form-control" rows="3" placeholder="Enter any travel requirements"></textarea>
+                                            </div>
+
+                                            <div class="col-12">
+                                                <div id="bookingMsg" class="mb-2 text-success" role="status" aria-live="polite"></div>
+                                                <button type="submit" class="btn btn-success w-100">Submit Booking Request</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+
+                <!-- Footer Start -->
+                <footer class="bg-dark text-white py-4">
+                    <div class="container text-center">
+                        <p>&copy; 2026 ChaleChalo Travel App | All rights reserved. Design with bootstrap</p>
+                    </div>
+                </footer>
+
+                <!-- Footer End -->
+            </div>
+
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                crossorigin="anonymous"></script>
+</body>
+
+</html>

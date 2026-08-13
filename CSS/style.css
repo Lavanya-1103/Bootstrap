@@ -35,3 +35,60 @@
         width: 100%;
     }
 }
+
+/* Contact page styles */
+.contact-section .contact-card {
+    border-radius: 0.75rem;
+    box-shadow: 0 0.75rem 1.5rem rgba(16, 24, 40, 0.06);
+}
+
+.contact-info {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border-radius: 0.75rem;
+    box-shadow: 0 0.5rem 1rem rgba(16, 24, 40, 0.04);
+}
+
+.contact-info h5 {
+    font-weight: 700;
+}
+
+.map-responsive iframe {
+    border-radius: 0.5rem;
+}
+
+@media (max-width: 991.98px) {
+    .contact-section .contact-card,
+    .contact-info {
+        padding: 1rem !important;
+    }
+}
+
+.contact-section .form-label {
+    font-weight: 600;
+}
+
+#formMsg {
+    min-height: 1.25rem;
+}
+
+/* Booking page styles */
+.booking-section .booking-card {
+    border-radius: 1rem;
+    padding: 1.25rem;
+}
+
+.booking-card .form-label {
+    font-weight: 600;
+}
+
+@media (max-width: 576px) {
+    .booking-card {
+        padding: 1rem;
+    }
+}
+
+.booking-summary {
+    background: #f8fafc;
+    border-radius: 0.6rem;
+    padding: 1rem;
+}
